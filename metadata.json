@@ -1,0 +1,5 @@
+{
+  "name": "VibeSync AI",
+  "description": "AI-powered mood-to-music and lifestyle recommendation app with real-time analysis and tracking.",
+  "requestFramePermissions": ["microphone"]
+}
